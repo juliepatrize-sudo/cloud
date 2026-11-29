@@ -660,7 +660,7 @@ transition: transform 0.35s ease, box-shadow 0.35s ease;
 
 /* PROJECT PAGE */
 .project-page {
-  padding: 1.5rem var(--padding-side);
+  padding: 200px var(--padding-side) 1.5rem;
   width: 100%;
   min-height: 80vh;
 }
@@ -860,7 +860,7 @@ transition: transform 0.35s ease, box-shadow 0.35s ease;
   margin: 0 auto;
   padding: 85px 40px 70px;
   min-height: 100vh;
-padding-top: 1rem;
+
 }
 
 /* BACK BUTTON */
@@ -1100,7 +1100,21 @@ padding-top: 1rem;
 ================================ */
 
 .project-card:nth-child(3) {
-  background: #f8fafc;
+  background: var(--primary);
+
+border-color: var(--primary);
+}
+
+.project-card:nth-child(3) h3 {
+  color: white;
+}
+
+.project-card:nth-child(3) h3::before {
+  background: white;
+}
+
+.project-card:nth-child(3) p {
+  color: #cbd5e1;
 }
 
 
@@ -1850,4 +1864,8 @@ padding-top: 1rem;
   background: white;
   color: #0f172a;
   transform: scale(1.08);
+}
+
+.project-card p {
+  white-space: pre-line;
 }

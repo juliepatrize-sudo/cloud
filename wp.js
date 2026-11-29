@@ -26,6 +26,14 @@ const memberData = {
       title: "Personal Motto",
       desc: "\"Pressure is a privilege.\" I believe that pressure and challenges are opportunities to grow, improve myself, and prove what I am capable of."
     },
+{
+  title: "Education",
+  desc: "2023 – Present\nBachelor of Science in Information Technology\nOpol Community College"
+},
+{
+  title: "Project Experience",
+  desc: "I have gained experience in analyzing project requirements, identifying user needs, organizing project information, and supporting the planning process. Through academic and team projects, I have developed skills in problem analysis, documentation, and coordinating project requirements."
+},
  {
   title: "Hobbies & Interests",
   desc: "Gaming, watching movies, and playing football. These are some of the things I enjoy doing during my free time.",
@@ -39,10 +47,13 @@ const memberData = {
  "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/bb2cac96-6bc4-4569-ae94-f2bf2ae6e8dc.jpg", 
 "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/c4e1d3af-5fe2-4c57-b778-24ffb76c56a7.jpg"
   ]
+
 }
+
     
   ]
 },
+
   jerwin: {
     name: "Jerwin G. Buray",
     role: "Programmer",
@@ -69,6 +80,16 @@ const memberData = {
       title: "Personal Motto",
       desc: "\"Everything in this world is temporary, so don't be afraid of failure. Failing is not a loss, but a lesson.\" I believe that life is full of challenges, and not everything will go as planned. What matters is that we learn from our mistakes, never give up, and continue moving forward. Every failure teaches us something valuable that brings us one step closer to our dreams."
     },
+
+{
+  title: "Education",
+  desc: "2023 – Present\nBachelor of Science in Information Technology\nOpol Community College"
+},
+{
+  title: "Project Experience",
+  desc: "I have gained experience in developing and implementing system features through academic and team projects. My experience includes working with code, troubleshooting technical issues, testing system functions, and collaborating with team members to develop functional and reliable solutions."
+},
+
   {
       title: "Hobbies & Interests",
       desc: "Watching movies, thrifting, playing video games, and traveling. I enjoy watching movies during my free time, looking for unique finds while thrifting, playing video games for entertainment and relaxation, and traveling to explore new places and experience different things.",
@@ -82,6 +103,7 @@ const memberData = {
  }
     ]
   },
+
 
   kharrel: {
     name: "Kharrel Jhaiane N. Mugot",
@@ -110,6 +132,16 @@ const memberData = {
       title: "Personal Motto",
       desc: "\"It is what it is.\" I believe that not everything is according to plan, things happen beyond my control where I cannot change anything. I choose to accept reality because life goes on no matter what happens"
     },
+  
+  {
+  title: "Education",
+  desc: "2023 – Present\nBachelor of Science in Information Technology\nOpol Community College"
+},
+{
+  title: "Project Experience",
+  desc: "I have gained experience in organizing project tasks, coordinating with team members, monitoring progress, and helping ensure that project activities are completed on time. Working on academic projects has strengthened my skills in planning, communication, coordination, and decision-making."
+},
+
   {
       title: "Hobbies & Interests",
       desc: "Online gaming, drinking coffee, watching movies at the cinema, and going out. I enjoy playing online games during my free time, relaxing with a good cup of coffee, watching movies at the cinema, and going out to explore new places and spend time with friends.",
@@ -151,6 +183,16 @@ const memberData = {
       title: "Personal Motto",
       desc: "\"Trust in the Lord with all your heart, and lean not on your own understanding.\" This reminds me to put my trust in God, especially when facing challenges and making difficult decisions. I believe that with faith, patience, and determination, everything will happen at the right time."
     },
+
+{
+  title: "Education",
+  desc: "2023 – Present\nBachelor of Science in Information Technology\nOpol Community College"
+},
+{
+  title: "Project Experience",
+  desc: "I have gained experience in preparing project documentation, organizing information, and presenting technical details in a clear and understandable manner. Through academic and team projects, I have developed skills in writing, editing, documentation, and maintaining consistency throughout project materials."
+},
+
  {
       title: "Hobbies & Interests",
       desc: "I enjoy watching movies, reading books, cooking, and crafting during my free time. These activities allow me to relax, express my creativity, explore different stories, and discover new perspectives.",
