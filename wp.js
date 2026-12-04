@@ -545,35 +545,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-
-function sendMessage() {
-
-  const fullname = document.getElementById("name").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const subject = document.getElementById("subject").value.trim();
-  const message = document.getElementById("message").value.trim();
-
-  if (
-    fullname === "" ||
-    email === "" ||
-    phone === "" ||
-    subject === "" ||
-    message === ""
-  ) {
-    alert("Please fill out all fields before sending.");
-    return;
-  }
-
-  alert("Message sent successfully!");
-
-  document.getElementById("name").value = "";
-  document.getElementById("email").value = "";
-  document.getElementById("phone").value = "";
-  document.getElementById("subject").value = "";
-  document.getElementById("message").value = "";
-}
-
 /* ================================
    GALLERY FULLSCREEN
 ================================ */
