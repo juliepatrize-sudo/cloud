@@ -11,7 +11,7 @@ const memberData = {
   details: [
     {
       title: "About Me",
-      desc: "Hi! I'm Charls Sylwen L. Bernales. I'm a Funny and Outtgoing person who enjoys having fun, meeting people, and trying new experiences. I love learning new things and challenging myself to become a better person. I believe that life is not just about working hard but also about enjoying every moment and making good memories."
+      desc: "Hi! I'm Charls Sylwen L. Bernales. I'm a funny and outgoing person who enjoys having fun, meeting people, and trying new experiences. I love learning new things and challenging myself to become a better person. I believe that life is not just about working hard but also about enjoying every moment and making good memories."
     },
  
     {
