@@ -35,19 +35,9 @@ const memberData = {
   desc: "I have gained experience in analyzing project requirements, identifying user needs, organizing project information, and supporting the planning process. Through academic and team projects, I have developed skills in problem analysis, documentation, and coordinating project requirements."
 },
  {
-  title: "Hobbies & Interests",
-  desc: "Gaming, watching movies, and playing football. These are some of the things I enjoy doing during my free time.",
-  photos: [
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/9f7cb833-0fe6-49fc-9362-8adbaa30589d.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/2f06c4c0-17a3-41fd-960c-c88255715454.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/c9b5f0ec-7479-422d-bc7b-7ca55088a45b-1.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/a088ca37-52a3-4778-bfa3-304ab0fe3d2f.jpg",
- "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/94e6a65f-853c-4bc3-acb2-dcb6fd79ba5f.jpg",
- "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/afa48aac-2044-43f1-a862-0c700aa311c5.jpg",
- "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/bb2cac96-6bc4-4569-ae94-f2bf2ae6e8dc.jpg", 
-"http://localhost/wordpresslaragon/wp-content/uploads/2026/11/c4e1d3af-5fe2-4c57-b778-24ffb76c56a7.jpg"
-  ]
-
+  title: "Personal Skills",
+  desc: "• Requirements Analysis\n• Problem Identification\n• Research and Data Gathering\n• Critical Thinking\n• Documentation Analysis"
+ 
 }
 
     
@@ -91,15 +81,10 @@ const memberData = {
 },
 
   {
-      title: "Hobbies & Interests",
-      desc: "Watching movies, thrifting, playing video games, and traveling. I enjoy watching movies during my free time, looking for unique finds while thrifting, playing video games for entertainment and relaxation, and traveling to explore new places and experience different things.",
+      title: "Personal Skills",
+      desc: "• HTML and CSS\n• JavaScript\n• Web Development\n• Debugging and Troubleshooting\n• Problem-Solving"
    
-  photos: [
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/Movie-night.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/CDO-Gaisano-road.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/666603182378289043.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/ml.jpg"
-  ]
+
  }
     ]
   },
@@ -143,15 +128,10 @@ const memberData = {
 },
 
   {
-      title: "Hobbies & Interests",
-      desc: "Online gaming, drinking coffee, watching movies at the cinema, and going out. I enjoy playing online games during my free time, relaxing with a good cup of coffee, watching movies at the cinema, and going out to explore new places and spend time with friends.",
+      title: "Personal Skills",
+      desc: "• Project Planning\n• Task Delegation\n• Time Management\n• Team Coordination\n• Leadership"
     
-   photos: [
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/Sm-downtown-cdo💙.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/download-4.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/download-3.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/1130192469023647288.jpg"
-  ]
+  
 }
     ]
   },
@@ -194,16 +174,10 @@ const memberData = {
 },
 
  {
-      title: "Hobbies & Interests",
-      desc: "I enjoy watching movies, reading books, cooking, and crafting during my free time. These activities allow me to relax, express my creativity, explore different stories, and discover new perspectives.",
+      title: "Personal Skills",
+      desc: "• Technical Documentation\n• Content Writing\n• Research and Information Gathering\n• Proofreading and Editing\n• HTML and CSS"
     
-  photos: [
-    
-"http://localhost/wordpresslaragon/wp-content/uploads/2026/11/craft.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/read-your-novel.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/c.jpg",
-    "http://localhost/wordpresslaragon/wp-content/uploads/2026/11/download-2.jpg"
-  ]
+ 
 }
   ]
 }
@@ -391,7 +365,7 @@ const projectSlides = [
   {
     name: "Kharrel's Individual Project",
     role: "Individual Project",
-    image: "http://wordpresslaragon.test/wp-content/uploads/2026/11/kharrel.jpg"
+    image: "http://localhost/wordpresslaragon/wp-content/uploads/2026/12/received_16163095101840072.jpeg"
   },
   {
     name: "Julie's Individual Project",
